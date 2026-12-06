@@ -12,7 +12,7 @@ body{background:linear-gradient(var(--bg),var(--bg2)) fixed;color:var(--text);fo
 main{max-width:760px;margin:auto;padding:48px 20px}
 a{color:inherit}
 header{text-align:center}
-.photo{width:104px;height:104px;margin:0 auto 16px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:40px;color:var(--gold)}
+.photo{width:120px;height:120px;margin:0 auto 16px;border:2px solid var(--gold);border-radius:50%;object-fit:cover;object-position:50% 20%;display:block}
 h1{font-size:34px;letter-spacing:4px}
 .class{color:var(--gold);font-weight:700;letter-spacing:6px}
 .lead{font-size:21px;margin:20px 0 8px;text-wrap:balance}
@@ -38,8 +38,7 @@ footer{text-align:center;margin-top:56px}
 <body>
 <main>
 <header>
-  <!-- 放照片：把「恩」換成 <img src="photo.jpg" alt="周伯恩" width="100" height="100" style="border-radius:50%;object-fit:cover"> -->
-  <div class="photo">恩</div>
+  <img class="photo" src="photo.jpg" alt="周伯恩" width="120" height="120">
   <h1>周伯恩</h1>
   <p class="dim">Bowen Chou ・ 台灣科技大學 管理學士班</p>
   <p class="class">機動詭客</p>
@@ -47,8 +46,7 @@ footer{text-align:center;margin-top:56px}
   <p class="dim">會寫程式的商管人：把麻煩的人工流程自動化，再把它講清楚。</p>
   <div class="btns">
     <a class="btn" href="mailto:the.dark.side.never.sleeps@gmail.com">Email</a>
-    <!-- TODO: 換成你的 GitHub 網址 -->
-    <a class="btn" href="https://github.com/">GitHub</a>
+    <a class="btn" href="https://github.com/55555bbbbbbb">GitHub</a>
   </div>
 </header>
 
@@ -58,7 +56,14 @@ footer{text-align:center;margin-top:56px}
   <div class="card"><h3>🏆 統一超商商業競賽<br>冠軍</h3><p class="dim">「學生專區」：雲端列印、多人外送分帳等校園服務。</p><span class="tag">提案 Pitch</span><span class="tag">Demo 開發</span></div>
   <div class="card"><h3>🏸 羽球技術動作智能分級<br>LOSSA 行動應用</h3><p class="dim">國家運動科學中心委託研究：模型訓練、資料管理、行動端部署。</p><span class="tag">技術開發</span></div>
 </div>
-<p class="dim" style="margin-top:12px">另入圍決選：臺科青創明日之星、運動數據應用創新競賽、全國大專院校永續金融知識競賽、GAIP 保險創新競賽。</p>
+<p class="dim" style="margin-top:12px">另入圍決選：臺科青創明日之星、運動數據應用創新競賽、全國大專院校永續金融知識競賽、GAIP 保險創新競賽、第 23 屆校園證券投資智慧王知識競賽。</p>
+
+<h2>研究與專案</h2>
+<div class="grid">
+  <div class="card"><h3>📄 混合式聯邦學習自適應防護機制</h3><p class="dim">第二作者。兼顧安全性與訓練效率；重新規劃研究方向與內容，預計投稿。</p><span class="tag">研究</span></div>
+  <div class="card"><h3>🔐 FITI 指紋防偽專案</h3><p class="dim">小型晶片上的 AI 指紋防偽：生物辨識市場資料、競品與案例整理、TAM／SAM 估算。</p><span class="tag">創業競賽</span><span class="tag">市場研究</span></div>
+  <div class="card"><h3>🏠 統一企業集團 i住家</h3><p class="dim">市場調查與介面研究。</p><span class="tag">市場研究</span></div>
+</div>
 
 <h2>我自動化過的東西</h2>
 <div class="grid">
@@ -92,6 +97,8 @@ footer{text-align:center;margin-top:56px}
   <li><time>2025/1 – 至今</time>臺科大管理學院 研究助理：AACSB 平台開發維護、伺服器管理、計算機概論助教、社群內容</li>
   <li><time>2025/1 – 2026/7</time>臺科大區塊鏈研究社 社長：Gavin Wood World Tour 臺科場、Web3.0 資訊營</li>
   <li><time>2024/1 – 至今</time>教育部學海計畫辦公室 行政助理：社群小編、新聞爬蟲、行政自動化</li>
+  <li><time>2024 – 至今</time>管理學士班系學會 公關：校園活動規劃</li>
+  <li><time>2021/1 – 2021/12</time>SIXVFX｜99 Meta NFT 社群管理與社群行銷</li>
   <li><time>專案</time>泰語文教 學生線上測驗系統：主導開發，教師發布題目與影片、學生線上作答</li>
 </ul>
 
