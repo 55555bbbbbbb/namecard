@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>周伯恩 Bowen Chou</title>
+<style>
+:root{--bg:#261e36;--bg2:#3a2d55;--card:#ffffff0d;--line:#c9bde633;--text:#f3eeff;--dim:#c3b8dc;--gold:#e8c87a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:linear-gradient(var(--bg),var(--bg2)) fixed;color:var(--text);font:16px/1.7 system-ui,"Noto Sans TC","Microsoft JhengHei",sans-serif}
+main{max-width:760px;margin:auto;padding:48px 20px}
+a{color:inherit}
+header{text-align:center}
+.photo{width:104px;height:104px;margin:0 auto 16px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:40px;color:var(--gold)}
+h1{font-size:34px;letter-spacing:4px}
+.class{color:var(--gold);font-weight:700;letter-spacing:6px}
+.lead{font-size:21px;margin:20px 0 8px;text-wrap:balance}
+.dim{color:var(--dim)}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+.btn{border:1px solid var(--gold);border-radius:999px;padding:8px 22px;text-decoration:none;color:var(--gold)}
+.btn:hover,.btn:focus-visible{background:var(--gold);color:var(--bg)}
+h2{color:var(--gold);font-size:19px;margin:56px 0 16px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+h3{font-size:16px;line-height:1.5;margin-bottom:6px}
+.tag{display:inline-block;font-size:12px;border:1px solid var(--line);border-radius:6px;padding:0 8px;margin:8px 4px 0 0;color:var(--dim)}
+svg{display:block;width:100%;max-width:380px;margin:auto}
+svg text{fill:var(--dim);font-size:14px;cursor:pointer}
+svg text.on{fill:var(--gold);font-weight:700}
+#proof{text-align:center;min-height:5.2em}
+ul{list-style:none}
+li{padding:10px 0;border-bottom:1px solid var(--line)}
+li time{display:block;color:var(--gold);font-size:13px}
+footer{text-align:center;margin-top:56px}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <!-- 放照片：把「恩」換成 <img src="photo.jpg" alt="周伯恩" width="100" height="100" style="border-radius:50%;object-fit:cover"> -->
+  <div class="photo">恩</div>
+  <h1>周伯恩</h1>
+  <p class="dim">Bowen Chou ・ 台灣科技大學 管理學士班</p>
+  <p class="class">機動詭客</p>
+  <p class="lead">重複的事交給腳本，時間留給有趣的問題。</p>
+  <p class="dim">會寫程式的商管人：把麻煩的人工流程自動化，再把它講清楚。</p>
+  <div class="btns">
+    <a class="btn" href="mailto:the.dark.side.never.sleeps@gmail.com">Email</a>
+    <!-- TODO: 換成你的 GitHub 網址 -->
+    <a class="btn" href="https://github.com/">GitHub</a>
+  </div>
+</header>
+
+<h2>代表成果</h2>
+<div class="grid">
+  <div class="card"><h3>🏆 2026 AWS 生成式 AI 應用黑客松<br>晶創未來組冠軍</h3><p class="dim">EdgeGuard：結合手機端模型與雲端 Agent 的主動式防詐方案。</p><span class="tag">產品構想</span><span class="tag">技術開發</span></div>
+  <div class="card"><h3>🏆 統一超商商業競賽<br>冠軍</h3><p class="dim">「學生專區」：雲端列印、多人外送分帳等校園服務。</p><span class="tag">提案 Pitch</span><span class="tag">Demo 開發</span></div>
+  <div class="card"><h3>🏸 羽球技術動作智能分級<br>LOSSA 行動應用</h3><p class="dim">國家運動科學中心委託研究：模型訓練、資料管理、行動端部署。</p><span class="tag">技術開發</span></div>
+</div>
+<p class="dim" style="margin-top:12px">另入圍決選：臺科青創明日之星、運動數據應用創新競賽、全國大專院校永續金融知識競賽、GAIP 保險創新競賽。</p>
+
+<h2>我自動化過的東西</h2>
+<div class="grid">
+  <div class="card"><h3>📰 新聞整理</h3><p class="dim">小編工作要追很多資訊 → Python 爬蟲搭配生成式 AI 做摘要、下標、分類與改寫。</p></div>
+  <div class="card"><h3>🖱️ 行政網頁操作</h3><p class="dim">學校、辦公室、打工的重複點擊 → 解析網頁 outerHTML，讓腳本代按。</p></div>
+  <div class="card"><h3>📊 Excel 雜務</h3><p class="dim">資料複製貼上、套函式 → Python 小腳本一次處理。文件檢查也交給程式。</p></div>
+  <div class="card"><h3>🎮 遊戲自動化（個人興趣）</h3><p class="dim">平常太忙沒空玩 → 影像辨識與 MAA 框架，做 3D 場景自動跑圖與策略遊戲的任務執行。</p></div>
+</div>
+
+<h2>角色面板</h2>
+<svg viewBox="0 0 360 300" aria-label="能力雷達圖">
+  <g fill="none" stroke="#c9bde655">
+    <polygon points="180,40 275,95 275,205 180,260 85,205 85,95"/>
+    <path d="M180 40V260M275 95L85 205M85 95L275 205"/>
+  </g>
+  <polygon fill="#e8c87a99" stroke="#e8c87a" points="180,58 252,108 244,187 180,210 114,188 109,109"/>
+  <g text-anchor="middle">
+    <text x="180" y="26" tabindex="0">探索動機</text>
+    <text x="313" y="93" tabindex="0">技術底子</text>
+    <text x="313" y="214" tabindex="0">學習敏捷</text>
+    <text x="180" y="284" tabindex="0">協作溝通</text>
+    <text x="47" y="214" tabindex="0">商業嗅覺</text>
+    <text x="47" y="93" tabindex="0">行動執行</text>
+  </g>
+</svg>
+<p id="proof" class="dim" aria-live="polite">點一個能力，看背後的經歷。</p>
+
+<h2>經歷</h2>
+<ul>
+  <li><time>2026/1 – 2026/11</time>碩擎科技 開發與行銷實習生：Awin／Heepsy 平台流程自動化、AI 影像資料集、CarX 國際合作、內容製作</li>
+  <li><time>2025/1 – 至今</time>臺科大管理學院 研究助理：AACSB 平台開發維護、伺服器管理、計算機概論助教、社群內容</li>
+  <li><time>2025/1 – 2026/7</time>臺科大區塊鏈研究社 社長：Gavin Wood World Tour 臺科場、Web3.0 資訊營</li>
+  <li><time>2024/1 – 至今</time>教育部學海計畫辦公室 行政助理：社群小編、新聞爬蟲、行政自動化</li>
+  <li><time>專案</time>泰語文教 學生線上測驗系統：主導開發，教師發布題目與影片、學生線上作答</li>
+</ul>
+
+<h2>工具與語言</h2>
+<div class="grid">
+  <div class="card"><h3>做出來</h3><p class="dim">Python、AI Agent、API 串接、地端模型、爬蟲、OCR</p></div>
+  <div class="card"><h3>設計與呈現</h3><p class="dim">Figma、Canva、Blender、Onshape、Krita、CapCut</p></div>
+  <div class="card"><h3>語言</h3><p class="dim">中文、英文（TOEIC 935）</p></div>
+</div>
+
+<footer>
+  <p>活動上聊得來？歡迎來信。</p>
+  <p><a href="mailto:the.dark.side.never.sleeps@gmail.com">the.dark.side.never.sleeps@gmail.com</a></p>
+</footer>
+</main>
+<script>
+const proof=[
+ "忙到沒空玩遊戲，就寫自動化讓它自己跑。",
+ "LOSSA 模型訓練與行動端部署、實驗室伺服器管理。",
+ "讀管理，一路做到 AI Agent、地端模型與端雲協同原型。",
+ "區塊鏈研究社社長、計概助教、跨國合作專案。",
+ "統一超商商業競賽冠軍；為 EdgeGuard 規劃訂閱與授權模式。",
+ "黑客松 Demo 原型、補習班線上測驗系統。"];
+const axes=document.querySelectorAll("svg text");
+axes.forEach((t,i)=>["click","mouseenter","focus"].forEach(e=>t.addEventListener(e,()=>{
+  axes.forEach(a=>a.classList.toggle("on",a===t));
+  document.getElementById("proof").textContent=proof[i];
+})));
+</script>
+</body>
+</html>
